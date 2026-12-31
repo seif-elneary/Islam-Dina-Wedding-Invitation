@@ -3,300 +3,208 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#fff8f8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#1d4a50">
 
-    <title>دعوة فرح إسلام ودينا</title>
-    <meta name="description" content="دعوتكم لمشاركتنا أجمل يوم في حياة إسلام ودينا.">
+    <title>دعوة فرح آدم وليلى</title>
+    <meta name="description" content="ندعوكم لمشاركتنا أجمل لحظات العمر. الجمعة 16 أبريل 2027، الساعة 8:00 مساءً.">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- شكل الدعوة لما تتبعت على واتساب وفيسبوك -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ar_EG">
+    <meta property="og:title" content="دعوة فرح آدم وليلى">
+    <meta property="og:description" content="ندعوكم لمشاركتنا أجمل لحظات العمر. الجمعة 16 أبريل 2027، الساعة 8:00 مساءً.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1726694064556-c9565e8e81c9?q=80&amp;fm=jpg&amp;fit=crop&amp;crop=faces&amp;w=1200&amp;h=630">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
 
+    <link rel="preconnect" href="https://images.unsplash.com">
+    <link rel="preload" href="assets/aref-ruqaa-arabic-700-normal.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
 </head>
 
-<body>
-    <!-- شاشة البداية -->
-    <section class="intro-screen" id="introScreen">
-        <div class="intro-background"></div>
-        <div class="intro-overlay"></div>
+<body class="locked">
 
-        <div class="intro-content">
-            <span class="intro-flower">✿</span>
-            <p class="intro-subtitle">بكل الحب والسعادة</p>
+    <!-- رسمة التطريز المستخدمة في الدعوة كلها -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="sprig" viewBox="0 0 290 310"><path d="M20 300C30 190 110 120 250 60M25.1 268.2Q36.3 244.1 67.1 241.8Q51.7 268.5 25.1 268.2M25.1 268.2Q1.1 256.7 -0.9 225.9Q25.7 241.6 25.1 268.2M36.7 232.9Q51.0 212.3 80.0 215.3Q61.3 237.7 36.7 232.9M36.7 232.9Q16.2 218.3 19.6 189.4Q41.7 208.3 36.7 232.9M54.1 200.5Q70.7 183.7 96.9 191.3Q76.1 209.0 54.1 200.5M54.1 200.5Q37.5 183.7 45.3 157.5Q62.9 178.6 54.1 200.5M79.5 168.3Q108.3 165.3 125.1 174.2M136.2 181.8Q147.2 174.9 154.3 187.4Q141.4 193.7 136.2 181.8M131.1 185.5Q141.1 193.9 131.4 204.5Q121.4 194.2 131.1 185.5M126.0 181.9Q121.1 194.0 108.0 188.1Q114.8 175.3 126.0 181.9M127.9 176.0Q114.8 175.0 116.5 160.7Q130.7 163.2 127.9 176.0M134.1 175.9Q131.0 163.2 145.1 160.3Q147.1 174.6 134.1 175.9M79.5 168.3Q66.7 150.3 78.2 127.6Q91.1 149.6 79.5 168.3M111.4 138.7Q129.4 129.1 148.8 142.5Q127.1 151.8 111.4 138.7M111.4 138.7Q102.0 120.6 115.7 101.4Q124.7 123.2 111.4 138.7M149.9 111.4Q167.4 104.3 183.6 118.8Q162.8 125.1 149.9 111.4M149.9 111.4Q143.1 93.9 157.7 77.8Q163.8 98.6 149.9 111.4M194.8 85.9Q211.2 80.7 224.7 95.3Q205.3 99.5 194.8 85.9M194.8 85.9Q189.8 69.4 204.5 56.1Q208.5 75.5 194.8 85.9M262.7 56.5Q271.2 48.4 279.7 58.2Q269.5 66.0 262.7 56.5M259.0 60.7Q269.3 66.2 262.6 77.3Q252.0 70.0 259.0 60.7M253.9 58.4Q251.7 69.9 239.2 67.0Q242.8 54.6 253.9 58.4M254.4 52.8Q242.9 54.3 241.8 41.5Q254.6 41.1 254.4 52.8M259.9 51.6Q254.9 41.1 266.8 36.1Q271.1 48.2 259.9 51.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M34.1 262.5L34.6 256.2M34.1 262.5L40.0 264.8M39.2 259.3L39.0 252.1M39.2 259.3L45.6 262.6M44.2 256.1L43.8 248.6M44.2 256.1L50.9 259.8M49.3 253.0L49.1 245.7M49.3 253.0L55.7 256.3M54.3 249.8L54.7 243.5M54.3 249.8L60.1 252.2M19.5 259.1L13.2 258.6M19.5 259.1L21.9 253.2M16.4 254.0L9.1 254.1M16.4 254.0L19.8 247.6M13.3 248.9L5.7 249.2M13.3 248.9L17.0 242.3M10.2 243.8L2.9 243.9M10.2 243.8L13.5 237.4M7.0 238.8L0.8 238.3M7.0 238.8L9.5 232.9M45.9 229.2L47.5 223.3M45.9 229.2L51.1 232.3M51.1 227.0L52.3 220.2M51.1 227.0L56.7 231.2M56.3 224.9L57.3 217.7M56.3 224.9L62.1 229.4M61.5 222.8L62.7 215.9M61.5 222.8L67.1 226.9M66.7 220.7L68.3 214.9M66.7 220.7L71.9 223.8M33.0 223.6L27.2 222.0M33.0 223.6L36.2 218.4M31.0 218.4L24.1 217.1M31.0 218.4L35.1 212.8M28.9 213.2L21.7 212.1M28.9 213.2L33.4 207.4M26.9 208.0L20.0 206.7M26.9 208.0L31.0 202.4M24.8 202.8L19.0 201.1M24.8 202.8L28.0 197.5M63.1 198.6L65.7 193.3M63.1 198.6L67.7 202.3M68.2 197.5L70.7 191.2M68.2 197.5L73.0 202.2M73.4 196.4L75.7 189.7M73.4 196.4L78.2 201.4M78.5 195.3L80.9 189.0M78.5 195.3L83.3 200.0M83.7 194.1L86.3 188.9M83.7 194.1L88.2 197.9M52.2 191.5L47.0 188.8M52.2 191.5L56.0 186.9M51.2 186.3L45.0 183.8M51.2 186.3L56.0 181.6M50.2 181.2L43.6 178.7M50.2 181.2L55.3 176.4M49.1 176.0L42.9 173.5M49.1 176.0L53.9 171.3M48.1 170.9L42.8 168.1M48.1 170.9L51.8 166.3M79.2 159.9L74.8 156.3M79.2 159.9L83.4 156.1M79.0 155.0L73.7 151.5M79.0 155.0L84.2 151.2M78.9 150.1L73.2 146.6M78.9 150.1L84.4 146.3M78.8 145.3L73.4 141.7M78.8 145.3L83.9 141.4M78.6 140.4L74.2 136.8M78.6 140.4L82.8 136.5M119.0 139.5L123.1 135.9M119.0 139.5L122.2 143.9M123.5 140.0L127.6 135.4M123.5 140.0L126.6 145.2M128.0 140.4L132.2 135.6M128.0 140.4L131.1 146.0M132.4 140.9L136.6 136.3M132.4 140.9L135.6 146.2M136.9 141.3L141.0 137.7M136.9 141.3L140.2 145.7M112.3 131.2L108.7 127.1M112.3 131.2L116.7 128.0M112.8 126.7L108.3 122.5M112.8 126.7L118.1 123.6M113.3 122.2L108.5 118.0M113.3 122.2L118.9 119.1M113.8 117.7L109.3 113.5M113.8 117.7L119.1 114.6M114.3 113.3L110.7 109.1M114.3 113.3L118.8 110.0M156.5 112.8L160.9 109.9M156.5 112.8L159.3 117.3M160.6 113.7L165.2 110.0M160.6 113.7L163.2 119.0M164.6 114.6L169.3 110.6M164.6 114.6L167.2 120.2M168.7 115.5L173.3 111.8M168.7 115.5L171.3 120.8M172.7 116.4L177.1 113.5M172.7 116.4L175.5 120.8M151.4 104.8L148.6 100.3M151.4 104.8L155.9 102.0M152.4 100.8L148.7 96.1M152.4 100.8L157.7 98.2M153.3 96.7L149.4 92.0M153.3 96.7L158.9 94.2M154.2 92.7L150.6 88.1M154.2 92.7L159.6 90.1M155.2 88.7L152.3 84.2M155.2 88.7L159.7 85.9M200.4 87.7L205.0 85.4M200.4 87.7L202.9 92.1M204.0 88.8L208.8 85.8M204.0 88.8L206.3 94.0M207.6 89.9L212.5 86.7M207.6 89.9L209.8 95.3M211.2 91.0L216.0 88.1M211.2 91.0L213.5 96.2M214.8 92.2L219.4 89.9M214.8 92.2L217.3 96.6M196.6 80.2L194.4 75.6M196.6 80.2L201.1 77.8M197.8 76.6L194.9 71.8M197.8 76.6L203.0 74.4M198.9 73.1L195.8 68.1M198.9 73.1L204.4 70.9M200.1 69.5L197.2 64.6M200.1 69.5L205.3 67.3M201.3 65.9L199.1 61.3M201.3 65.9L205.7 63.5" fill="none" stroke="currentColor" stroke-width=".7" opacity=".7"/><g fill="currentColor"><circle cx="131.1" cy="180.2" r="4.6"/><circle cx="258.0" cy="56.0" r="4.1"/><circle cx="14.9" cy="245.1" r="2.4"/><circle cx="7.3" cy="242.6" r="1.9"/><circle cx="0.7" cy="240.5" r="1.4"/><circle cx="52.3" cy="175.4" r="2.4"/><circle cx="46.0" cy="170.5" r="1.9"/><circle cx="40.5" cy="166.2" r="1.4"/><circle cx="85.1" cy="140.2" r="2.4"/><circle cx="79.7" cy="134.3" r="1.9"/><circle cx="75.0" cy="129.2" r="1.4"/><circle cx="165.4" cy="83.5" r="2.4"/><circle cx="161.5" cy="76.5" r="1.9"/><circle cx="158.1" cy="70.4" r="1.4"/></g></symbol></svg>
 
-            <h1 class="intro-names">
-                Islam <span>&</span> Dina
-            </h1>
+    <!-- شاشة البداية: الظرف -->
+    <section class="intro" id="introScreen" aria-label="ظرف الدعوة">
+        <div class="photo"><img data-photo="cover" alt=""></div>
 
-            <p class="intro-description">
-                ندعوكم لمشاركتنا أجمل لحظات العمر
-            </p>
+        <div class="envelope" id="envelope">
+            <div class="envelope-shadow"><div class="envelope-paper">
+                <svg class="sprig sprig-start" aria-hidden="true"><use href="#sprig"/></svg>
+                <svg class="sprig sprig-end" aria-hidden="true"><use href="#sprig"/></svg>
+            </div></div>
 
-            <div class="envelope" id="envelope">
-                <div class="envelope-letter">♡</div>
-                <div class="envelope-body"></div>
-                <div class="envelope-flap"></div>
+            <div class="seal" id="seal" aria-hidden="true"><span><b id="sealGroom">آ</b><b></b><b id="sealBride">ل</b></span></div>
+
+            <div class="envelope-text">
+                <p>بكل الحب والسعادة</p>
+                <h1 class="names"><span data-groom>آدم</span> <i>و</i><span data-bride>ليلى</span></h1>
+                <p>ندعوكم لمشاركتنا أجمل لحظات العمر</p>
+                <button class="button button-light" id="openInvitation" type="button">افتح دعوتك</button>
             </div>
-
-            <button class="primary-button open-button" id="openInvitation" type="button">
-                افتح دعوتك ♡
-            </button>
-
-            <p class="music-status" id="musicStatus">
-            </p>
         </div>
     </section>
 
     <!-- محتوى الدعوة -->
-    <main id="invitation" class="invitation hidden">
+    <main id="invitation" class="invitation" inert>
 
-        <!-- شريط الموسيقى -->
-        <div class="music-bar">
-            <span>♪ موسيقى يومنا المميز</span>
-            <button id="musicButton" class="music-button" type="button">
-                إيقاف الموسيقى
-            </button>
-        </div>
+        <!-- زر الموسيقى -->
+        <button id="musicButton" class="music-button" type="button" aria-label="تشغيل الموسيقى" title="تشغيل الموسيقى">
+            <span class="bars" aria-hidden="true"><b></b><b></b><b></b><b></b></span>
+        </button>
 
         <!-- المقدمة -->
-        <section class="hero section-padding">
-            <div class="hero-ornament ornament-top">❀</div>
+        <section class="hero">
+            <div class="photo"><img data-photo="cover" alt="صورة العروسين"></div>
 
-            <p class="eyebrow">بِسْمِ اللهِ الرَّحْمَنِ الرَّحِيمِ</p>
+            <div class="hero-text">
+                <p class="basmala">بِسْمِ اللهِ الرَّحْمَنِ الرَّحِيمِ</p>
+                <p class="verse">وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً</p>
 
-            <p class="hero-intro">
-                وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنْفُسِكُمْ أَزْوَاجًا
-            </p>
+                <div class="pearls" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div>
 
-            <div class="hero-divider"><span>♡</span></div>
+                <p>بكل الحب ندعوكم لحضور حفل زفاف</p>
+                <h2 class="names"><span data-groom>آدم</span> <i>و</i><span data-bride>ليلى</span></h2>
 
-            <p class="eyebrow">بكل الحب ندعوكم لحضور حفل زفاف</p>
+                <p class="date" id="heroDate">
+                    <span data-weekday>الجمعة</span>
+                    <strong data-day>16</strong>
+                    <span><span data-month>أبريل</span> <span data-year>2027</span></span>
+                </p>
 
-            <h2 class="couple-names">
-                <span data-groom>إسلام</span>
-                <span class="ampersand">&</span>
-                <span data-bride>دينا</span>
-            </h2>
-
-            <p class="hero-message">
-                فرحتنا لا تكتمل إلا بوجودكم ومشاركتكم أجمل أيام حياتنا
-            </p>
-
-            <div class="hero-date">
-                <span class="date-icon">✿</span>
-                <span id="heroDateText">الجمعة، 25 ديسمبر 2026</span>
+                <p class="hero-message">فرحتنا لا تكتمل إلا بوجودكم ومشاركتكم أجمل أيام حياتنا</p>
             </div>
-
-            <div class="hero-ornament ornament-bottom">❀</div>
         </section>
 
         <!-- العد التنازلي -->
-        <section class="countdown-section section-padding reveal">
-            <p class="eyebrow">اللحظة المنتظرة تقترب</p>
-            <h2 class="section-title">باقي على فرحتنا</h2>
+        <section class="countdown-section">
+            <svg class="sprig sprig-start" aria-hidden="true"><use href="#sprig"/></svg>
+            <svg class="sprig sprig-end" aria-hidden="true"><use href="#sprig"/></svg>
 
-            <div class="countdown" dir="rtl">
-                <div class="countdown-box">
-                    <strong id="days">00</strong>
-                    <span>يوم</span>
-                </div>
-                <div class="countdown-box">
-                    <strong id="hours">00</strong>
-                    <span>ساعة</span>
-                </div>
-                <div class="countdown-box">
-                    <strong id="minutes">00</strong>
-                    <span>دقيقة</span>
-                </div>
-                <div class="countdown-box">
-                    <strong id="seconds">00</strong>
-                    <span>ثانية</span>
-                </div>
+            <h2 class="title">باقي على فرحتنا</h2>
+            <div class="countdown" role="timer">
+                <div class="unit unit-days"><strong id="days">00</strong><span id="daysLabel">يوم</span></div>
+                <div class="unit"><strong id="hours">00</strong><span>ساعة</span></div>
+                <div class="unit"><strong id="minutes">00</strong><span>دقيقة</span></div>
+                <div class="unit"><strong id="seconds">00</strong><span>ثانية</span></div>
             </div>
-
-            <p id="countdownMessage" class="muted-text">
-                مستنيين اليوم الجميل معاكم ♡
-            </p>
+            <p id="countdownMessage">مستنيين اليوم الجميل معاكم</p>
         </section>
 
         <!-- تفاصيل الفرح -->
-        <section class="details-section section-padding reveal">
-            <p class="eyebrow">احفظوا الموعد</p>
-            <h2 class="section-title">تفاصيل يومنا</h2>
+        <section class="section details-section">
+            <h2 class="title">تفاصيل يومنا</h2>
 
-            <div class="details-grid">
-                <article class="detail-card">
-                    <span class="detail-icon">♡</span>
-                    <h3>موعد الفرح</h3>
-                    <p id="detailDate">الجمعة، 25 ديسمبر 2026</p>
-                </article>
+            <dl class="details">
+                <div>
+                    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 8h22v19H5zM5 14h22M11 4v7M21 4v7"/><path d="M16 23.5c-3-2-4-3.2-4-4.6a2 2 0 0 1 4-.7 2 2 0 0 1 4 .7c0 1.4-1 2.6-4 4.6z"/></svg>
+                    <dt>موعد الفرح</dt>
+                    <dd id="detailDate">الجمعة، 16 أبريل 2027</dd>
+                </div>
+                <div>
+                    <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="11.5"/><path d="M16 9v7l5 3"/></svg>
+                    <dt>الساعة</dt>
+                    <dd id="detailTime">8:00 مساءً</dd>
+                </div>
+                <div>
+                    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 28V14a11 11 0 0 1 22 0v14M2 28h28M11 28V15a5 5 0 0 1 10 0v13M16 28V10"/></svg>
+                    <dt>مكان الاحتفال</dt>
+                    <dd id="detailVenue">قاعة ليالي اللؤلؤ</dd>
+                    <dd class="small" id="detailAddress">كورنيش النيل، المعادي، القاهرة</dd>
+                </div>
+            </dl>
 
-                <article class="detail-card">
-                    <span class="detail-icon">◷</span>
-                    <h3>الساعة</h3>
-                    <p id="detailTime">الثامنه مساءً</p>
-                </article>
-
-                <article class="detail-card">
-                    <span class="detail-icon">♧</span>
-                    <h3>مكان الاحتفال</h3>
-                    <p id="detailVenue">قاعة كرستال</p>
-                    <p class="muted-text" id="detailAddress">خلف بنك مصر، كفر الشيخ، مصر</p>
-                </article>
-            </div>
-
-            <button id="calendarButton" class="outline-button" type="button">
-                أضف الموعد إلى التقويم ♡
-            </button>
+            <button id="calendarButton" class="button button-outline" type="button">أضف الموعد إلى التقويم</button>
         </section>
 
-        <!-- الخريطة -->
-        <section class="location-section section-padding reveal" id="locationMap">
-            <p class="eyebrow">نتشرف بوجودكم</p>
-            <h2 class="section-title">طريقكم لفرحتنا</h2>
+        <!-- القاعة والخريطة -->
+        <section class="location-section" id="locationMap">
+            <svg class="hall" id="hall" viewBox="0 0 800 310" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M57.0 300V173.0A43.0 43.0 0 0 1 143.0 173.0V300M169.0 300V173.0A43.0 43.0 0 0 1 255.0 173.0V300M545.0 300V173.0A43.0 43.0 0 0 1 631.0 173.0V300M657.0 300V173.0A43.0 43.0 0 0 1 743.0 173.0V300M302.0 300V160.0A98.0 98.0 0 0 1 498.0 160.0V300M314.0 300V160.0A86.0 86.0 0 0 1 486.0 160.0V300M40 300V104H272V44H528V104H760V300M20 300H780M10 308H790M32 104V96H272M528 96H768V104M264 44V34H536V44M276 34V24H292V34M305 34V24H321V34M334 34V24H350V34M363 34V24H379V34M392 34V24H408V34M421 34V24H437V34M450 34V24H466V34M479 34V24H495V34M508 34V24H524V34M40 96V88H54V96M69 96V88H83V96M98 96V88H112V96M127 96V88H141V96M156 96V88H170V96M185 96V88H199V96M214 96V88H228V96M243 96V88H257V96M536 96V88H550V96M565 96V88H579V96M594 96V88H608V96M623 96V88H637V96M652 96V88H666V96M681 96V88H695V96M710 96V88H724V96M739 96V88H753V96" stroke-width="2"/><path d="M65.0 300V173.0A35.0 35.0 0 0 1 135.0 173.0V300M65.0 173.0H135.0M51.0 300V173.0M149.0 300V173.0M100 173.0L131.4 160.0M100 173.0L118.9 144.7M100 173.0L100.0 139.0M100 173.0L81.1 144.7M100 173.0L68.6 160.0M100 173.0V300M177.0 300V173.0A35.0 35.0 0 0 1 247.0 173.0V300M177.0 173.0H247.0M163.0 300V173.0M261.0 300V173.0M212 173.0L243.4 160.0M212 173.0L230.9 144.7M212 173.0L212.0 139.0M212 173.0L193.1 144.7M212 173.0L180.6 160.0M212 173.0V300M553.0 300V173.0A35.0 35.0 0 0 1 623.0 173.0V300M553.0 173.0H623.0M539.0 300V173.0M637.0 300V173.0M588 173.0L619.4 160.0M588 173.0L606.9 144.7M588 173.0L588.0 139.0M588 173.0L569.1 144.7M588 173.0L556.6 160.0M588 173.0V300M665.0 300V173.0A35.0 35.0 0 0 1 735.0 173.0V300M665.0 173.0H735.0M651.0 300V173.0M749.0 300V173.0M700 173.0L731.4 160.0M700 173.0L718.9 144.7M700 173.0L700.0 139.0M700 173.0L681.1 144.7M700 173.0L668.6 160.0M700 173.0V300M326.0 300V160.0A74.0 74.0 0 0 1 474.0 160.0V300M326 160H474M400 160V300M400 160L467.4 132.1M400 160L451.6 108.4M400 160L427.9 92.6M400 160L400.0 87.0M400 160L372.1 92.6M400 160L348.4 108.4M400 160L332.6 132.1M340 176H390V292H340ZM410 176H460V292H410ZM156 104V146M148 158L156 146L164 158V178L156 188L148 178ZM156 146V188M644 104V146M636 158L644 146L652 158V178L644 188L636 178ZM644 146V188" stroke-width="1"/><g fill="currentColor" stroke="none"><circle cx="156" cy="168" r="3"/><circle cx="644" cy="168" r="3"/></g></svg>
 
-            <p class="section-description">
-                مستنيينكم تنورونا وتشاركونا أجمل لحظات العمر
-            </p>
-
-            <div class="map-card">
-                <div class="map-header">
-                    <div class="map-pin">⌖</div>
-                    <div>
-                        <h3 id="mapVenueName">قاعة كرستال</h3>
-                        <p id="mapVenueAddress">خلف بنك مصر، كفر الشيخ، مصر</p>
-                    </div>
-                </div>
+            <div class="location-body">
+                <h2 class="title">طريقكم لفرحتنا</h2>
+                <h3 id="mapVenueName">قاعة ليالي اللؤلؤ</h3>
+                <p id="mapVenueAddress">كورنيش النيل، المعادي، القاهرة</p>
 
                 <div class="map-frame">
-                    <iframe id="weddingMap" title="خريطة مكان الفرح" src="https://maps.google.com/maps?q=31.1281676,30.6410813&z=17&output=embed" loading="lazy" allowfullscreen>
-                    </iframe>
+                    <iframe id="weddingMap" title="خريطة مكان الفرح" loading="lazy" allowfullscreen></iframe>
                 </div>
 
-                <a id="openMapDirections" class="primary-button map-button" href="https://www.google.com/maps/place/%D9%82%D8%A7%D8%B9%D8%A9+%D9%85%D8%A7%D8%B1%D8%A7%D8%AF%D9%88%D9%86%D8%A7+%D8%B3%D8%AA%D8%A7%D8%B1%E2%80%AD/@31.1283683,30.6421805,18.1z/data=!4m6!3m5!1s0x14f65b6b6f187219:0xefd121f418f0982f!8m2!3d31.1281676!4d30.6410813!16s%2Fg%2F11c43q5rrd?entry=ttu"
-                    target="_blank" rel="noopener noreferrer">
-                    افتح الطريق للقاعة ↗
-                </a>
+                <a id="openMapDirections" class="button" href="#" target="_blank" rel="noopener noreferrer">افتح الطريق للقاعة</a>
+                <p class="small">وجودكم هو أجمل هدية لينا</p>
             </div>
-
-            <p class="map-footer">وجودكم هو أجمل هدية لينا ♡</p>
         </section>
 
         <!-- معرض الصور -->
-        <section class="gallery-section section-padding reveal">
-            <p class="eyebrow">لحظات من حكايتنا</p>
-            <h2 class="section-title">ذكرياتنا الجميلة</h2>
+        <section class="section gallery-section">
+            <h2 class="title">ذكرياتنا الجميلة</h2>
+            <p class="lead">كل صورة حكاية، وكل لحظة بتجمعنا ليها ذكرى</p>
 
-            <p class="section-description">
-                كل صورة حكاية، وكل لحظة بتجمعنا ليها ذكرى
-            </p>
-
-            <div class="gallery-grid">
-                <button class="gallery-item" type="button" aria-label="عرض الصورة الأولى">
-                    <img src="assets/gallery-1.jpg" alt="صورة من ذكريات العروسين" loading="lazy">
-                    <span>♡</span>
-                </button>
-
-                <button class="gallery-item" type="button" aria-label="عرض الصورة الثانية">
-                    <img src="assets/gallery-2.jpg" alt="ذكرى جميلة للعروسين" loading="lazy">
-                    <span>♡</span>
-                </button>
-
-                <button class="gallery-item" type="button" aria-label="عرض الصورة الثالثة">
-                    <img src="assets/gallery-3.jpg" alt="لحظة مميزة للعروسين" loading="lazy">
-                    <span>♡</span>
-                </button>
+            <div class="gallery">
+                <button class="gallery-item" type="button" aria-label="عرض الصورة الأولى"><img data-photo="0" alt="العروسين يضحكان معًا" loading="lazy"></button>
+                <button class="gallery-item" type="button" aria-label="عرض الصورة الثانية"><img data-photo="1" alt="العروسين بين الشجر" loading="lazy"></button>
+                <button class="gallery-item" type="button" aria-label="عرض الصورة الثالثة"><img data-photo="2" alt="العروسين أمام سور من الحجر" loading="lazy"></button>
             </div>
         </section>
 
-        <!-- نافذة تكبير الصور -->
-        <div class="lightbox" id="lightbox" aria-hidden="true">
-            <button id="lightboxClose" class="lightbox-close" type="button" aria-label="إغلاق الصورة">×</button>
-            <img id="lightboxImage" src="" alt="صورة مكبرة">
-        </div>
-
         <!-- التهنئة -->
-        <section class="wishes-section section-padding reveal">
-            <p class="eyebrow">شاركونا فرحتنا</p>
-            <h2 class="section-title">كلمة من القلب</h2>
+        <section class="wishes-section">
+            <div class="wishes-card">
+                <h2 class="title">كلمة من القلب</h2>
+                <p class="lead">اكتبوا لنا أجمل كلمات التهنئة والدعوات</p>
 
-            <p class="section-description">
-                اكتبوا لنا أجمل كلمات التهنئة والدعوات
-            </p>
+                <form id="wishesForm">
+                    <label for="wishesName">اسمك</label>
+                    <input id="wishesName" name="name" type="text" autocomplete="name" placeholder="اكتب اسمك هنا" maxlength="80" required>
 
-            <form id="wishesForm" class="wishes-form">
-                <label for="wishesName">اسمك</label>
-                <input id="wishesName" name="name" type="text" placeholder="اكتب اسمك هنا" maxlength="80" required>
+                    <label for="wishesMessage">رسالة التهنئة</label>
+                    <textarea id="wishesMessage" name="message" placeholder="اكتب تهنئتك للعروسين..." rows="4" maxlength="1000" required></textarea>
 
-                <label for="wishesMessage">رسالة التهنئة</label>
-                <textarea id="wishesMessage" name="message" placeholder="اكتب تهنئتك للعروسين..." rows="4" maxlength="1000" required></textarea>
-
-                <button class="primary-button" type="submit">
-                    إرسال التهنئة ♡
-                </button>
-
-                <p id="wishesStatus" class="form-status" role="status"></p>
-            </form>
+                    <button class="button" type="submit">إرسال التهنئة</button>
+                    <p id="wishesStatus" class="small" role="status"></p>
+                </form>
+            </div>
         </section>
 
         <!-- مشاركة الدعوة -->
-        <section class="share-section section-padding reveal">
-            <div class="share-heart">♡</div>
-            <h2 class="section-title">فرحتنا بيكم تكمل</h2>
-
-            <p class="section-description">
-                شاركوا دعوتنا مع أحبابكم
-            </p>
-
+        <section class="section share-section">
+            <h2 class="title">فرحتنا بيكم تكمل</h2>
+            <p class="lead">شاركوا دعوتنا مع أحبابكم</p>
             <div class="share-buttons">
-                <button id="shareButton" class="primary-button" type="button">
-                    شارك الدعوة
-                </button>
-
-                <button id="copyButton" class="outline-button" type="button">
-                    انسخ رابط الدعوة
-                </button>
+                <button id="shareButton" class="button" type="button">شارك الدعوة</button>
+                <button id="copyButton" class="button button-outline" type="button">انسخ رابط الدعوة</button>
             </div>
         </section>
 
         <!-- الختام -->
-        <footer class="footer">
-            <div class="footer-flower">❀</div>
+        <footer class="closing">
+            <svg class="sprig sprig-start" aria-hidden="true"><use href="#sprig"/></svg>
+            <svg class="sprig sprig-end" aria-hidden="true"><use href="#sprig"/></svg>
             <p>وجودكم يسعدنا ويزيد فرحتنا</p>
-
-            <h2>
-                <span data-groom>إسلام</span>
-                <span>&</span>
-                <span data-bride>دينا</span>
-            </h2>
-
-            <p class="footer-small">صُنعت بكل الحب ♡</p>
+            <p class="names"><span data-groom>آدم</span> <i>و</i><span data-bride>ليلى</span></p>
+            <p class="small">صُنعت بكل الحب</p>
         </footer>
 
+        <aside class="developer" dir="ltr" lang="en">
+            <h2>Need a Wedding Invitation?</h2>
+            <p>Let's Create Something Beautiful Together</p>
+            <a class="button button-light" href="https://wa.me/201012087282?text=Hello%20Seif%2C%20I%20want%20to%20book%20a%20wedding%20invitation." target="_blank" rel="noopener noreferrer">Book Your Invitation</a>
+            <p class="small">Designed &amp; Developed by <a href="https://github.com/seif-elneary" target="_blank" rel="noopener noreferrer">Seif Elneary</a></p>
+        </aside>
     </main>
 
-    <!-- الموسيقى -->
-    <audio id="weddingMusic" src="assets/music.mp3" preload="auto" loop>
-    </audio>
-    <footer class="developer-footer">
-        <h3>Need a Wedding Invitation?</h3>
-        <p>Let's Create Something Beautiful Together</p>
+    <!-- نافذة تكبير الصور -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="صورة مكبرة" hidden>
+        <button id="lightboxClose" class="lightbox-close" type="button" aria-label="إغلاق الصورة">×</button>
+        <img id="lightboxImage" src="data:," alt="">
+    </div>
 
-        <a href="https://wa.me/201012087282?text=Hello%20Seif%2C%20I%20want%20to%20book%20a%20wedding%20invitation." target="_blank" rel="noopener noreferrer" class="book-invitation-btn">
-        Book Your Invitation
-    </a>
-
-        <div class="developer-credit">
-            Designed & Developed by
-            <a href="https://github.com/seif-elneary" target="_blank" rel="noopener noreferrer">
-            Seif Elneary
-        </a>
-        </div>
-    </footer>
-
+    <audio id="weddingMusic" src="assets/music.mp3" preload="auto" loop></audio>
 </body>
 
 </html>
